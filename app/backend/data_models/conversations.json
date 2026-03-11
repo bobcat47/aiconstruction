@@ -1,0 +1,51 @@
+{
+    "title": "conversations",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "Primary key, auto-increment"
+        },
+        "user_id": {
+            "type": "string",
+            "description": "Initiator user ID"
+        },
+        "human_profile_id": {
+            "type": "integer",
+            "description": "Human profile ID"
+        },
+        "subject": {
+            "type": "string",
+            "description": "Conversation subject"
+        },
+        "agent_type": {
+            "type": "string",
+            "description": "Type of agent"
+        },
+        "status": {
+            "type": "string",
+            "description": "active, closed, archived"
+        },
+        "last_message_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Last message timestamp"
+        },
+        "message_count": {
+            "type": "integer",
+            "description": "Total messages in conversation"
+        },
+        "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Record creation timestamp"
+        }
+    },
+    "required": [
+        "id",
+        "user_id",
+        "human_profile_id",
+        "subject",
+        "status"
+    ]
+}

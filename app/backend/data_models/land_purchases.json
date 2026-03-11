@@ -1,0 +1,57 @@
+{
+    "title": "land_purchases",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "Primary key, auto-increment"
+        },
+        "user_id": {
+            "type": "string",
+            "description": "User ID of the purchaser"
+        },
+        "land_parcel_id": {
+            "type": "integer",
+            "description": "ID of the purchased land parcel"
+        },
+        "purchase_price": {
+            "type": "number",
+            "description": "Final purchase price"
+        },
+        "currency": {
+            "type": "string",
+            "description": "Currency used for purchase (USD, GBP, EUR)"
+        },
+        "payment_method": {
+            "type": "string",
+            "description": "Payment method (monero, ethereum, solana)"
+        },
+        "transaction_id": {
+            "type": "string",
+            "description": "Blockchain transaction ID"
+        },
+        "status": {
+            "type": "string",
+            "description": "Purchase status: pending, completed, cancelled"
+        },
+        "purchase_date": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Date of purchase"
+        },
+        "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Record creation timestamp"
+        }
+    },
+    "required": [
+        "id",
+        "user_id",
+        "land_parcel_id",
+        "purchase_price",
+        "currency",
+        "payment_method",
+        "status"
+    ]
+}

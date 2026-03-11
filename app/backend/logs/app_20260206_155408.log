@@ -1,0 +1,60 @@
+2026-02-06 15:54:08,219 - main - INFO - === Logging system initialized ===
+2026-02-06 15:54:08,219 - main - INFO - Log file: logs/app_20260206_155408.log
+2026-02-06 15:54:08,219 - main - INFO - Log level: INFO
+2026-02-06 15:54:08,220 - main - INFO - Timestamp: 20260206_155408
+2026-02-06 15:54:09,277 - main - INFO - Included router: routers.aihub.router
+2026-02-06 15:54:09,502 - main - INFO - Included router: routers.applications.router
+2026-02-06 15:54:09,517 - main - INFO - Included router: routers.auth.router
+2026-02-06 15:54:09,519 - main - INFO - Included router: routers.health.router
+2026-02-06 15:54:09,821 - main - INFO - Included router: routers.land_parcels.router
+2026-02-06 15:54:09,984 - main - INFO - Included router: routers.projects.router
+2026-02-06 15:54:10,259 - main - INFO - Included router: routers.settings.router
+2026-02-06 15:54:10,310 - main - INFO - Included router: routers.storage.router
+2026-02-06 15:54:10,324 - main - INFO - Included router: routers.user.router
+2026-02-06 15:54:10,492 - main - INFO - Included router: routers.workers.router
+2026-02-06 15:54:10,493 - main - INFO - === Application startup initiated ===
+2026-02-06 15:54:10,493 - services.database - DEBUG - [DB_OP] Starting database initialization
+2026-02-06 15:54:10,494 - services.database - INFO - 🔧 Starting database initialization...
+2026-02-06 15:54:10,494 - core.database - INFO - Starting database initialization...
+2026-02-06 15:54:10,494 - core.config - DEBUG - Read dynamic attribute database_url from environment variable DATABASE_URL
+2026-02-06 15:54:10,494 - core.database - INFO - Normalizing database URL for async compatibility...
+2026-02-06 15:54:10,495 - core.database - INFO - Creating async database engine...
+2026-02-06 15:54:10,495 - core.database - INFO - Using QueuePool with connection pooling for non-Lambda environment
+2026-02-06 15:54:10,566 - core.database - INFO - Database engine created successfully
+2026-02-06 15:54:10,567 - core.database - INFO - Creating async session maker...
+2026-02-06 15:54:10,567 - core.database - INFO - Async session maker created successfully
+2026-02-06 15:54:10,567 - core.database - INFO - Database connection initialized successfully
+2026-02-06 15:54:10,567 - services.database - INFO - 🔧 Database connection initialized, now creating tables if tables not exist...
+2026-02-06 15:54:10,568 - core.database - DEBUG - [DB_OP] Starting create_tables
+2026-02-06 15:54:10,568 - core.database - INFO - 🔧 Starting table creation...
+2026-02-06 15:54:12,051 - core.database - INFO - Tables initialized successfully
+2026-02-06 15:54:12,051 - core.database - DEBUG - [DB_OP] Create tables completed in 1.4834s
+2026-02-06 15:54:12,113 - services.database - INFO - 🔧 Table creation completed
+2026-02-06 15:54:12,113 - services.database - INFO - Database initialized successfully
+2026-02-06 15:54:12,114 - services.database - DEBUG - [DB_OP] Database initialization completed in 1.6202s
+2026-02-06 15:54:12,117 - services.mock_data - INFO - Processing mock data file applications.json for table applications
+2026-02-06 15:54:12,118 - services.mock_data - INFO - Processing mock data file land_parcels.json for table land_parcels
+2026-02-06 15:54:12,120 - services.mock_data - INFO - Processing mock data file projects.json for table projects
+2026-02-06 15:54:12,123 - services.mock_data - INFO - Processing mock data file workers.json for table workers
+2026-02-06 15:54:14,190 - services.mock_data - INFO - Table workers already has 4 rows; skipping mock insert
+2026-02-06 15:54:14,191 - services.mock_data - INFO - Table applications already has 4 rows; skipping mock insert
+2026-02-06 15:54:14,317 - services.mock_data - INFO - Table land_parcels already has 4 rows; skipping mock insert
+2026-02-06 15:54:14,437 - services.mock_data - INFO - Table projects already has 4 rows; skipping mock insert
+2026-02-06 15:54:14,498 - services.database - DEBUG - [DB_OP] Starting database initialization
+2026-02-06 15:54:14,498 - services.database - INFO - 🔧 Starting database initialization...
+2026-02-06 15:54:14,498 - core.database - INFO - Starting database initialization...
+2026-02-06 15:54:14,499 - core.database - INFO - Database already initialized
+2026-02-06 15:54:14,499 - services.database - INFO - 🔧 Database connection initialized, now creating tables if tables not exist...
+2026-02-06 15:54:14,499 - core.database - DEBUG - [DB_OP] Starting create_tables
+2026-02-06 15:54:14,499 - core.database - INFO - Tables already initialized
+2026-02-06 15:54:14,499 - services.database - INFO - 🔧 Table creation completed
+2026-02-06 15:54:14,500 - services.database - INFO - Database initialized successfully
+2026-02-06 15:54:14,500 - services.database - DEBUG - [DB_OP] Database initialization completed in 0.0019s
+2026-02-06 15:54:14,500 - core.config - DEBUG - Read dynamic attribute admin_user_id from environment variable ADMIN_USER_ID
+2026-02-06 15:54:14,500 - core.config - DEBUG - Read dynamic attribute admin_user_email from environment variable ADMIN_USER_EMAIL
+2026-02-06 15:54:14,921 - services.auth - DEBUG - Admin user 158576 already exists
+2026-02-06 15:54:14,982 - main - INFO - === Application startup completed successfully ===
+2026-02-06 15:54:55,005 - services.database - DEBUG - [DB_OP] Starting database close
+2026-02-06 15:54:55,262 - core.database - INFO - Database connection closed and engine disposed
+2026-02-06 15:54:55,263 - services.database - INFO - Database connections closed
+2026-02-06 15:54:55,263 - services.database - DEBUG - [DB_OP] Database close completed in 0.2578s

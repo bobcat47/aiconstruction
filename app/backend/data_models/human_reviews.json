@@ -1,0 +1,41 @@
+{
+    "title": "human_reviews",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "Primary key, auto-increment"
+        },
+        "user_id": {
+            "type": "string",
+            "description": "Reviewer user ID"
+        },
+        "human_profile_id": {
+            "type": "integer",
+            "description": "Reviewed human ID"
+        },
+        "bounty_id": {
+            "type": "integer",
+            "description": "Related bounty ID"
+        },
+        "rating": {
+            "type": "integer",
+            "description": "Rating 1-5"
+        },
+        "comment": {
+            "type": "string",
+            "description": "Review comment"
+        },
+        "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Record creation timestamp"
+        }
+    },
+    "required": [
+        "id",
+        "user_id",
+        "human_profile_id",
+        "rating"
+    ]
+}

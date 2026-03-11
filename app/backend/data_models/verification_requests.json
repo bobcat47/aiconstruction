@@ -1,0 +1,62 @@
+{
+    "title": "verification_requests",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "Primary key, auto-increment"
+        },
+        "user_id": {
+            "type": "string",
+            "description": "User ID"
+        },
+        "user_type": {
+            "type": "string",
+            "description": "Type of user (worker, agent)"
+        },
+        "status": {
+            "type": "string",
+            "description": "Verification status (pending, approved, rejected)"
+        },
+        "verification_fee": {
+            "type": "number",
+            "description": "Fee paid for verification"
+        },
+        "payment_method": {
+            "type": "string",
+            "description": "Payment method (monero, bitcoin, card)"
+        },
+        "transaction_hash": {
+            "type": "string",
+            "description": "Cryptocurrency transaction hash"
+        },
+        "documents": {
+            "type": "string",
+            "description": "JSON string of uploaded document URLs"
+        },
+        "reason": {
+            "type": "string",
+            "description": "Reason for verification request"
+        },
+        "admin_notes": {
+            "type": "string",
+            "description": "Admin review notes"
+        },
+        "verified_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Verification approval timestamp"
+        },
+        "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Request creation timestamp"
+        }
+    },
+    "required": [
+        "id",
+        "user_id",
+        "user_type",
+        "status"
+    ]
+}

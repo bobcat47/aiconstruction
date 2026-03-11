@@ -1,0 +1,71 @@
+{
+    "title": "workers",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "Primary key, auto-increment"
+        },
+        "user_id": {
+            "type": "string",
+            "description": "Worker user ID"
+        },
+        "name": {
+            "type": "string",
+            "description": "Worker full name"
+        },
+        "specialty": {
+            "type": "string",
+            "description": "Worker specialty/trade"
+        },
+        "experience": {
+            "type": "string",
+            "description": "Years of experience"
+        },
+        "hourly_rate": {
+            "type": "number",
+            "description": "Hourly rate in dollars"
+        },
+        "rating": {
+            "type": "number",
+            "description": "Worker rating (0-5)"
+        },
+        "location": {
+            "type": "string",
+            "description": "Worker location"
+        },
+        "availability": {
+            "type": "string",
+            "description": "Availability status: available, busy, unavailable"
+        },
+        "skills": {
+            "type": "string",
+            "description": "Comma-separated list of skills"
+        },
+        "completed_projects": {
+            "type": "integer",
+            "description": "Number of completed projects"
+        },
+        "image_url": {
+            "type": "string",
+            "description": "Worker profile image URL"
+        },
+        "bio": {
+            "type": "string",
+            "description": "Worker bio/description"
+        },
+        "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Registration timestamp"
+        }
+    },
+    "required": [
+        "id",
+        "user_id",
+        "name",
+        "specialty",
+        "hourly_rate",
+        "availability"
+    ]
+}

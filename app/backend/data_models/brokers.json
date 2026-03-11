@@ -1,0 +1,67 @@
+{
+    "title": "brokers",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "Primary key, auto-increment"
+        },
+        "user_id": {
+            "type": "string",
+            "description": "User ID of the broker"
+        },
+        "license_number": {
+            "type": "string",
+            "description": "Real estate license number"
+        },
+        "license_state": {
+            "type": "string",
+            "description": "State where license is valid"
+        },
+        "license_expiry": {
+            "type": "string",
+            "format": "date",
+            "description": "License expiration date"
+        },
+        "verification_status": {
+            "type": "string",
+            "description": "Verification status: pending, verified, rejected"
+        },
+        "background_check_status": {
+            "type": "string",
+            "description": "Background check status: pending, passed, failed"
+        },
+        "performance_bond_amount": {
+            "type": "number",
+            "description": "Performance bond amount posted"
+        },
+        "rating": {
+            "type": "number",
+            "description": "Broker rating (0-5)"
+        },
+        "total_transactions": {
+            "type": "integer",
+            "description": "Total number of completed transactions"
+        },
+        "company_name": {
+            "type": "string",
+            "description": "Brokerage company name"
+        },
+        "phone": {
+            "type": "string",
+            "description": "Contact phone number"
+        },
+        "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Record creation timestamp"
+        }
+    },
+    "required": [
+        "id",
+        "user_id",
+        "license_number",
+        "license_state",
+        "verification_status"
+    ]
+}

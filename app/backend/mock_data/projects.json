@@ -1,0 +1,54 @@
+[
+    {
+        "user_id": "demo_agent_1",
+        "title": "Downtown Office Complex",
+        "description": "15-story mixed-use building with retail and office space",
+        "location": "San Francisco, CA",
+        "budget": 12000000,
+        "timeline": "12 months",
+        "status": "in_progress",
+        "required_workers": 45,
+        "skills_required": "General Contractor, Structural Engineer, Electrician, Plumber",
+        "image_url": "/images/photo1770421951.jpg",
+        "created_at": "2026-01-15 10:00:00"
+    },
+    {
+        "user_id": "demo_agent_1",
+        "title": "Residential Tower",
+        "description": "Luxury apartment building with 200 units",
+        "location": "New York, NY",
+        "budget": 25000000,
+        "timeline": "15 months",
+        "status": "planning",
+        "required_workers": 60,
+        "skills_required": "General Contractor, Architect, Electrician, HVAC Specialist",
+        "image_url": "/images/photo1770421951.jpg",
+        "created_at": "2026-01-20 14:30:00"
+    },
+    {
+        "user_id": "demo_agent_2",
+        "title": "Commercial Building Project",
+        "description": "Need experienced electricians for large-scale commercial installation",
+        "location": "Los Angeles, CA",
+        "budget": 8000000,
+        "timeline": "3 months",
+        "status": "planning",
+        "required_workers": 8,
+        "skills_required": "Electrician, Project Manager",
+        "image_url": "/images/photo1770421951.jpg",
+        "created_at": "2026-02-01 09:00:00"
+    },
+    {
+        "user_id": "demo_agent_2",
+        "title": "Residential Development",
+        "description": "Seeking carpenters for custom home construction",
+        "location": "Austin, TX",
+        "budget": 5000000,
+        "timeline": "6 months",
+        "status": "planning",
+        "required_workers": 12,
+        "skills_required": "Carpenter, General Contractor",
+        "image_url": "/images/photo1770421951.jpg",
+        "created_at": "2026-02-03 11:00:00"
+    }
+]

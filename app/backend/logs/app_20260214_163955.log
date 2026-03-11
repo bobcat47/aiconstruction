@@ -1,0 +1,84 @@
+2026-02-14 16:39:55,700 - main - INFO - === Logging system initialized ===
+2026-02-14 16:39:55,700 - main - INFO - Log file: logs/app_20260214_163955.log
+2026-02-14 16:39:55,700 - main - INFO - Log level: INFO
+2026-02-14 16:39:55,700 - main - INFO - Timestamp: 20260214_163955
+2026-02-14 16:39:56,321 - main - INFO - Included router: routers.aihub.router
+2026-02-14 16:39:56,380 - main - INFO - Included router: routers.api_keys.router
+2026-02-14 16:39:56,487 - main - INFO - Included router: routers.applications.router
+2026-02-14 16:39:56,501 - main - INFO - Included router: routers.auth.router
+2026-02-14 16:39:56,561 - main - INFO - Included router: routers.bounties.router
+2026-02-14 16:39:56,613 - main - INFO - Included router: routers.bounty_applications.router
+2026-02-14 16:39:56,665 - main - INFO - Included router: routers.brokers.router
+2026-02-14 16:39:56,719 - main - INFO - Included router: routers.contractors.router
+2026-02-14 16:39:56,764 - main - INFO - Included router: routers.conversation_messages.router
+2026-02-14 16:39:56,815 - main - INFO - Included router: routers.conversations.router
+2026-02-14 16:39:56,833 - main - INFO - Included router: routers.crypto_payments.router
+2026-02-14 16:39:56,834 - main - INFO - Included router: routers.currency.router
+2026-02-14 16:39:56,835 - main - INFO - Included router: routers.health.router
+2026-02-14 16:39:56,888 - main - INFO - Included router: routers.human_profiles.router
+2026-02-14 16:39:56,931 - main - INFO - Included router: routers.human_reviews.router
+2026-02-14 16:39:56,974 - main - INFO - Included router: routers.land_parcels.router
+2026-02-14 16:39:57,090 - main - INFO - Included router: routers.land_purchases.router
+2026-02-14 16:39:57,138 - main - INFO - Included router: routers.listing_authorizations.router
+2026-02-14 16:39:57,183 - main - INFO - Included router: routers.messages.router
+2026-02-14 16:39:57,236 - main - INFO - Included router: routers.permits.router
+2026-02-14 16:39:57,288 - main - INFO - Included router: routers.project_milestones.router
+2026-02-14 16:39:57,336 - main - INFO - Included router: routers.projects.router
+2026-02-14 16:39:57,383 - main - INFO - Included router: routers.public_records.router
+2026-02-14 16:39:57,402 - main - INFO - Included router: routers.settings.router
+2026-02-14 16:39:57,436 - main - INFO - Included router: routers.storage.router
+2026-02-14 16:39:57,477 - main - INFO - Included router: routers.subscription_plans.router
+2026-02-14 16:39:57,484 - main - INFO - Included router: routers.user.router
+2026-02-14 16:39:57,535 - main - INFO - Included router: routers.user_subscriptions.router
+2026-02-14 16:39:57,581 - main - INFO - Included router: routers.verification_requests.router
+2026-02-14 16:39:57,715 - main - INFO - Included router: routers.workers.router
+2026-02-14 16:39:57,716 - main - INFO - === Application startup initiated ===
+2026-02-14 16:39:57,716 - services.database - DEBUG - [DB_OP] Starting database initialization
+2026-02-14 16:39:57,716 - services.database - INFO - 🔧 Starting database initialization...
+2026-02-14 16:39:57,716 - core.database - INFO - Starting database initialization...
+2026-02-14 16:39:57,716 - core.config - DEBUG - Read dynamic attribute database_url from environment variable DATABASE_URL
+2026-02-14 16:39:57,716 - core.database - INFO - Normalizing database URL for async compatibility...
+2026-02-14 16:39:57,717 - core.database - INFO - Creating async database engine...
+2026-02-14 16:39:57,717 - core.database - INFO - Using QueuePool with connection pooling for non-Lambda environment
+2026-02-14 16:39:57,759 - core.database - INFO - Database engine created successfully
+2026-02-14 16:39:57,759 - core.database - INFO - Creating async session maker...
+2026-02-14 16:39:57,760 - core.database - INFO - Async session maker created successfully
+2026-02-14 16:39:57,760 - core.database - INFO - Database connection initialized successfully
+2026-02-14 16:39:57,760 - services.database - INFO - 🔧 Database connection initialized, now creating tables if tables not exist...
+2026-02-14 16:39:57,760 - core.database - DEBUG - [DB_OP] Starting create_tables
+2026-02-14 16:39:57,760 - core.database - INFO - 🔧 Starting table creation...
+2026-02-14 16:40:00,666 - core.database - INFO - Tables initialized successfully
+2026-02-14 16:40:00,667 - core.database - DEBUG - [DB_OP] Create tables completed in 2.9069s
+2026-02-14 16:40:00,725 - services.database - INFO - 🔧 Table creation completed
+2026-02-14 16:40:00,725 - services.database - INFO - Database initialized successfully
+2026-02-14 16:40:00,725 - services.database - DEBUG - [DB_OP] Database initialization completed in 3.0093s
+2026-02-14 16:40:00,726 - services.mock_data - INFO - Processing mock data file applications.json for table applications
+2026-02-14 16:40:00,726 - services.mock_data - INFO - Processing mock data file human_profiles.json for table human_profiles
+2026-02-14 16:40:00,727 - services.mock_data - INFO - Processing mock data file land_parcels.json for table land_parcels
+2026-02-14 16:40:00,728 - services.mock_data - INFO - Processing mock data file projects.json for table projects
+2026-02-14 16:40:00,729 - services.mock_data - INFO - Processing mock data file subscription_plans.json for table subscription_plans
+2026-02-14 16:40:02,863 - services.mock_data - INFO - Table projects already has 4 rows; skipping mock insert
+2026-02-14 16:40:02,866 - services.mock_data - INFO - Table land_parcels already has 14 rows; skipping mock insert
+2026-02-14 16:40:02,867 - services.mock_data - INFO - Table applications already has 4 rows; skipping mock insert
+2026-02-14 16:40:02,867 - services.mock_data - INFO - Table subscription_plans already has 4 rows; skipping mock insert
+2026-02-14 16:40:02,868 - services.mock_data - INFO - Table human_profiles already has 6 rows; skipping mock insert
+2026-02-14 16:40:02,921 - services.mock_data - INFO - Processing mock data file workers.json for table workers
+2026-02-14 16:40:03,921 - services.mock_data - INFO - Table workers already has 4 rows; skipping mock insert
+2026-02-14 16:40:03,979 - services.database - DEBUG - [DB_OP] Starting database initialization
+2026-02-14 16:40:03,980 - services.database - INFO - 🔧 Starting database initialization...
+2026-02-14 16:40:03,980 - core.database - INFO - Starting database initialization...
+2026-02-14 16:40:03,980 - core.database - INFO - Database already initialized
+2026-02-14 16:40:03,980 - services.database - INFO - 🔧 Database connection initialized, now creating tables if tables not exist...
+2026-02-14 16:40:03,980 - core.database - DEBUG - [DB_OP] Starting create_tables
+2026-02-14 16:40:03,980 - core.database - INFO - Tables already initialized
+2026-02-14 16:40:03,981 - services.database - INFO - 🔧 Table creation completed
+2026-02-14 16:40:03,981 - services.database - INFO - Database initialized successfully
+2026-02-14 16:40:03,981 - services.database - DEBUG - [DB_OP] Database initialization completed in 0.0015s
+2026-02-14 16:40:03,981 - core.config - DEBUG - Read dynamic attribute admin_user_id from environment variable ADMIN_USER_ID
+2026-02-14 16:40:03,981 - core.config - DEBUG - Read dynamic attribute admin_user_email from environment variable ADMIN_USER_EMAIL
+2026-02-14 16:40:04,415 - services.auth - DEBUG - Admin user 158576 already exists
+2026-02-14 16:40:04,473 - main - INFO - === Application startup completed successfully ===
+2026-02-14 16:40:12,631 - services.database - DEBUG - [DB_OP] Starting database close
+2026-02-14 16:40:12,951 - core.database - INFO - Database connection closed and engine disposed
+2026-02-14 16:40:12,951 - services.database - INFO - Database connections closed
+2026-02-14 16:40:12,951 - services.database - DEBUG - [DB_OP] Database close completed in 0.3203s

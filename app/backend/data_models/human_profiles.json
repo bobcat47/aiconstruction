@@ -1,0 +1,78 @@
+{
+    "title": "human_profiles",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "Primary key, auto-increment"
+        },
+        "user_id": {
+            "type": "string",
+            "description": "User ID"
+        },
+        "display_name": {
+            "type": "string",
+            "description": "Display name"
+        },
+        "location": {
+            "type": "string",
+            "description": "City/region"
+        },
+        "skills": {
+            "type": "string",
+            "description": "Comma-separated skills"
+        },
+        "hourly_rate": {
+            "type": "number",
+            "description": "Hourly rate in USD"
+        },
+        "bio": {
+            "type": "string",
+            "description": "Short bio"
+        },
+        "avatar_url": {
+            "type": "string",
+            "description": "Avatar image URL"
+        },
+        "availability_status": {
+            "type": "string",
+            "description": "available, busy, offline"
+        },
+        "wallet_type": {
+            "type": "string",
+            "description": "ethereum, solana, monero"
+        },
+        "wallet_address": {
+            "type": "string",
+            "description": "Crypto wallet address"
+        },
+        "rating": {
+            "type": "number",
+            "description": "Average rating 0-5"
+        },
+        "total_reviews": {
+            "type": "integer",
+            "description": "Total number of reviews"
+        },
+        "total_tasks_completed": {
+            "type": "integer",
+            "description": "Total tasks completed"
+        },
+        "verified": {
+            "type": "boolean",
+            "description": "Whether profile is verified"
+        },
+        "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Record creation timestamp"
+        }
+    },
+    "required": [
+        "id",
+        "user_id",
+        "display_name",
+        "skills",
+        "hourly_rate"
+    ]
+}

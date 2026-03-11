@@ -1,0 +1,65 @@
+{
+    "title": "project_milestones",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "Primary key, auto-increment"
+        },
+        "project_id": {
+            "type": "integer",
+            "description": "Associated project ID"
+        },
+        "milestone_name": {
+            "type": "string",
+            "description": "Milestone name"
+        },
+        "description": {
+            "type": "string",
+            "description": "Milestone description"
+        },
+        "planned_start_date": {
+            "type": "string",
+            "format": "date",
+            "description": "Planned start date"
+        },
+        "planned_end_date": {
+            "type": "string",
+            "format": "date",
+            "description": "Planned end date"
+        },
+        "actual_start_date": {
+            "type": "string",
+            "format": "date",
+            "description": "Actual start date"
+        },
+        "actual_end_date": {
+            "type": "string",
+            "format": "date",
+            "description": "Actual end date"
+        },
+        "status": {
+            "type": "string",
+            "description": "Status: not_started, in_progress, completed, delayed"
+        },
+        "completion_percentage": {
+            "type": "integer",
+            "description": "Completion percentage (0-100)"
+        },
+        "assigned_contractor_id": {
+            "type": "integer",
+            "description": "Assigned contractor ID"
+        },
+        "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Record creation timestamp"
+        }
+    },
+    "required": [
+        "id",
+        "project_id",
+        "milestone_name",
+        "status"
+    ]
+}

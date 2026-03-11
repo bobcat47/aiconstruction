@@ -1,0 +1,58 @@
+[
+    {
+        "name": "Free",
+        "price_usd": 0,
+        "price_xmr": 0,
+        "max_projects": 2,
+        "max_applications": 5,
+        "priority_listing": false,
+        "advanced_analytics": false,
+        "api_access": false,
+        "support_level": "community",
+        "features": "{\"project_limit\": 2, \"application_limit\": 5, \"basic_search\": true, \"email_notifications\": true}",
+        "is_active": true,
+        "created_at": "2026-02-06 10:00:00"
+    },
+    {
+        "name": "Basic",
+        "price_usd": 29,
+        "price_xmr": 0.18,
+        "max_projects": 10,
+        "max_applications": 25,
+        "priority_listing": false,
+        "advanced_analytics": false,
+        "api_access": false,
+        "support_level": "email",
+        "features": "{\"project_limit\": 10, \"application_limit\": 25, \"advanced_search\": true, \"email_notifications\": true, \"project_templates\": true}",
+        "is_active": true,
+        "created_at": "2026-02-06 10:00:00"
+    },
+    {
+        "name": "Professional",
+        "price_usd": 79,
+        "price_xmr": 0.49,
+        "max_projects": 50,
+        "max_applications": 100,
+        "priority_listing": true,
+        "advanced_analytics": true,
+        "api_access": true,
+        "support_level": "priority",
+        "features": "{\"project_limit\": 50, \"application_limit\": 100, \"advanced_search\": true, \"email_notifications\": true, \"sms_notifications\": true, \"project_templates\": true, \"team_collaboration\": true, \"custom_branding\": true}",
+        "is_active": true,
+        "created_at": "2026-02-06 10:00:00"
+    },
+    {
+        "name": "Enterprise",
+        "price_usd": 199,
+        "price_xmr": 1.23,
+        "max_projects": -1,
+        "max_applications": -1,
+        "priority_listing": true,
+        "advanced_analytics": true,
+        "api_access": true,
+        "support_level": "dedicated",
+        "features": "{\"project_limit\": -1, \"application_limit\": -1, \"advanced_search\": true, \"email_notifications\": true, \"sms_notifications\": true, \"project_templates\": true, \"team_collaboration\": true, \"custom_branding\": true, \"white_label\": true, \"dedicated_account_manager\": true, \"sla_guarantee\": true}",
+        "is_active": true,
+        "created_at": "2026-02-06 10:00:00"
+    }
+]

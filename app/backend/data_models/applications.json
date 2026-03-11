@@ -1,0 +1,46 @@
+{
+    "title": "applications",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "Primary key, auto-increment"
+        },
+        "user_id": {
+            "type": "string",
+            "description": "Worker user ID who applied"
+        },
+        "project_id": {
+            "type": "integer",
+            "description": "Project ID being applied to"
+        },
+        "worker_id": {
+            "type": "integer",
+            "description": "Worker profile ID"
+        },
+        "status": {
+            "type": "string",
+            "description": "Application status: pending, accepted, rejected"
+        },
+        "cover_letter": {
+            "type": "string",
+            "description": "Application cover letter/message"
+        },
+        "proposed_rate": {
+            "type": "number",
+            "description": "Proposed hourly rate"
+        },
+        "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Application timestamp"
+        }
+    },
+    "required": [
+        "id",
+        "user_id",
+        "project_id",
+        "worker_id",
+        "status"
+    ]
+}

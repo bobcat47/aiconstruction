@@ -1,0 +1,34 @@
+[
+    {
+        "user_id": "demo_worker_1",
+        "project_id": 1,
+        "worker_id": 1,
+        "status": "pending",
+        "cover_letter": "I am very interested in the Downtown Office Complex project. With 15 years of experience as a general contractor, I have successfully managed similar mixed-use developments.",
+        "applied_at": "2026-01-18 10:00:00"
+    },
+    {
+        "user_id": "demo_worker_2",
+        "project_id": 1,
+        "worker_id": 2,
+        "status": "accepted",
+        "cover_letter": "As a licensed structural engineer with 12 years of experience, I would be an excellent fit for this 15-story building project.",
+        "applied_at": "2026-01-19 14:30:00"
+    },
+    {
+        "user_id": "demo_worker_3",
+        "project_id": 3,
+        "worker_id": 3,
+        "status": "pending",
+        "cover_letter": "I have extensive experience in large-scale commercial electrical installations and would love to contribute to this project.",
+        "applied_at": "2026-02-02 09:00:00"
+    },
+    {
+        "user_id": "demo_worker_4",
+        "project_id": 4,
+        "worker_id": 4,
+        "status": "under_review",
+        "cover_letter": "My expertise in custom home construction makes me a perfect candidate for this residential development project.",
+        "applied_at": "2026-02-04 11:00:00"
+    }
+]

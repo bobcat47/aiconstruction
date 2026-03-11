@@ -1,0 +1,49 @@
+{
+    "title": "bounty_applications",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "Primary key, auto-increment"
+        },
+        "user_id": {
+            "type": "string",
+            "description": "Applicant user ID"
+        },
+        "bounty_id": {
+            "type": "integer",
+            "description": "Bounty ID"
+        },
+        "human_profile_id": {
+            "type": "integer",
+            "description": "Human profile ID"
+        },
+        "cover_message": {
+            "type": "string",
+            "description": "Application message"
+        },
+        "proposed_rate": {
+            "type": "number",
+            "description": "Proposed rate if different"
+        },
+        "estimated_completion": {
+            "type": "string",
+            "description": "Estimated completion time"
+        },
+        "status": {
+            "type": "string",
+            "description": "pending, accepted, rejected, withdrawn"
+        },
+        "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Record creation timestamp"
+        }
+    },
+    "required": [
+        "id",
+        "user_id",
+        "bounty_id",
+        "status"
+    ]
+}

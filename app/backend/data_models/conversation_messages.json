@@ -1,0 +1,42 @@
+{
+    "title": "conversation_messages",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "Primary key, auto-increment"
+        },
+        "user_id": {
+            "type": "string",
+            "description": "Sender user ID"
+        },
+        "conversation_id": {
+            "type": "integer",
+            "description": "Conversation ID"
+        },
+        "sender_type": {
+            "type": "string",
+            "description": "agent or human"
+        },
+        "content": {
+            "type": "string",
+            "description": "Message content"
+        },
+        "read": {
+            "type": "boolean",
+            "description": "Whether message has been read"
+        },
+        "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Record creation timestamp"
+        }
+    },
+    "required": [
+        "id",
+        "user_id",
+        "conversation_id",
+        "sender_type",
+        "content"
+    ]
+}

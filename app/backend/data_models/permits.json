@@ -1,0 +1,64 @@
+{
+    "title": "permits",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "Primary key, auto-increment"
+        },
+        "project_id": {
+            "type": "integer",
+            "description": "Associated project ID"
+        },
+        "permit_type": {
+            "type": "string",
+            "description": "Type: building, electrical, plumbing, mechanical, grading"
+        },
+        "permit_number": {
+            "type": "string",
+            "description": "Official permit number"
+        },
+        "jurisdiction": {
+            "type": "string",
+            "description": "Issuing jurisdiction"
+        },
+        "application_date": {
+            "type": "string",
+            "format": "date",
+            "description": "Application submission date"
+        },
+        "approval_date": {
+            "type": "string",
+            "format": "date",
+            "description": "Approval date"
+        },
+        "expiry_date": {
+            "type": "string",
+            "format": "date",
+            "description": "Permit expiration date"
+        },
+        "status": {
+            "type": "string",
+            "description": "Status: pending, approved, rejected, expired"
+        },
+        "cost": {
+            "type": "number",
+            "description": "Permit cost"
+        },
+        "notes": {
+            "type": "string",
+            "description": "Additional notes"
+        },
+        "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Record creation timestamp"
+        }
+    },
+    "required": [
+        "id",
+        "project_id",
+        "permit_type",
+        "status"
+    ]
+}

@@ -1,0 +1,68 @@
+{
+    "title": "land_parcels",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "Primary key, auto-increment"
+        },
+        "title": {
+            "type": "string",
+            "description": "Land parcel title"
+        },
+        "location": {
+            "type": "string",
+            "description": "Land location address"
+        },
+        "size": {
+            "type": "string",
+            "description": "Land size (e.g., '5.2 acres')"
+        },
+        "price": {
+            "type": "number",
+            "description": "Land price in dollars"
+        },
+        "zoning": {
+            "type": "string",
+            "description": "Zoning type: residential, commercial, industrial, mixed"
+        },
+        "status": {
+            "type": "string",
+            "description": "Status: available, pending, sold"
+        },
+        "latitude": {
+            "type": "number",
+            "description": "GPS latitude"
+        },
+        "longitude": {
+            "type": "number",
+            "description": "GPS longitude"
+        },
+        "description": {
+            "type": "string",
+            "description": "Land description"
+        },
+        "utilities": {
+            "type": "string",
+            "description": "Available utilities (comma-separated)"
+        },
+        "image_url": {
+            "type": "string",
+            "description": "Land image URL"
+        },
+        "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Listing timestamp"
+        }
+    },
+    "required": [
+        "id",
+        "title",
+        "location",
+        "size",
+        "price",
+        "zoning",
+        "status"
+    ]
+}

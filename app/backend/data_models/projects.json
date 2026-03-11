@@ -1,0 +1,63 @@
+{
+    "title": "projects",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "Primary key, auto-increment"
+        },
+        "user_id": {
+            "type": "string",
+            "description": "AI agent user ID who created the project"
+        },
+        "title": {
+            "type": "string",
+            "description": "Project title"
+        },
+        "description": {
+            "type": "string",
+            "description": "Project description"
+        },
+        "location": {
+            "type": "string",
+            "description": "Project location"
+        },
+        "budget": {
+            "type": "number",
+            "description": "Project budget in dollars"
+        },
+        "timeline": {
+            "type": "string",
+            "description": "Project timeline (e.g., '6 months')"
+        },
+        "status": {
+            "type": "string",
+            "description": "Project status: planning, in_progress, completed"
+        },
+        "required_workers": {
+            "type": "integer",
+            "description": "Number of workers needed"
+        },
+        "skills_required": {
+            "type": "string",
+            "description": "Comma-separated list of required skills"
+        },
+        "image_url": {
+            "type": "string",
+            "description": "Project image URL"
+        },
+        "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Creation timestamp"
+        }
+    },
+    "required": [
+        "id",
+        "user_id",
+        "title",
+        "location",
+        "budget",
+        "status"
+    ]
+}

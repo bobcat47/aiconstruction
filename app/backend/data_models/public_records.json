@@ -1,0 +1,76 @@
+{
+    "title": "public_records",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "Primary key, auto-increment"
+        },
+        "parcel_id": {
+            "type": "string",
+            "description": "County assessor parcel ID"
+        },
+        "county": {
+            "type": "string",
+            "description": "County name"
+        },
+        "state": {
+            "type": "string",
+            "description": "State abbreviation"
+        },
+        "owner_name": {
+            "type": "string",
+            "description": "Property owner name from public records"
+        },
+        "assessed_value": {
+            "type": "number",
+            "description": "County assessed value"
+        },
+        "acreage": {
+            "type": "number",
+            "description": "Property acreage"
+        },
+        "zoning": {
+            "type": "string",
+            "description": "Zoning classification"
+        },
+        "tax_status": {
+            "type": "string",
+            "description": "Tax status: current, delinquent, lien"
+        },
+        "last_sale_date": {
+            "type": "string",
+            "format": "date",
+            "description": "Last sale date"
+        },
+        "last_sale_price": {
+            "type": "number",
+            "description": "Last sale price"
+        },
+        "foreclosure_status": {
+            "type": "string",
+            "description": "Foreclosure status if applicable"
+        },
+        "data_source": {
+            "type": "string",
+            "description": "Source: county_assessor, tax_lien_db, foreclosure_list"
+        },
+        "last_updated": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Last data update timestamp"
+        },
+        "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Record creation timestamp"
+        }
+    },
+    "required": [
+        "id",
+        "parcel_id",
+        "county",
+        "state",
+        "data_source"
+    ]
+}

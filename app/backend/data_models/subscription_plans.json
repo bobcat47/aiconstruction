@@ -1,0 +1,64 @@
+{
+    "title": "subscription_plans",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "Primary key, auto-increment"
+        },
+        "name": {
+            "type": "string",
+            "description": "Plan name (Free, Basic, Professional, Enterprise)"
+        },
+        "price_usd": {
+            "type": "number",
+            "description": "Monthly price in USD"
+        },
+        "price_xmr": {
+            "type": "number",
+            "description": "Monthly price in Monero (XMR)"
+        },
+        "max_projects": {
+            "type": "integer",
+            "description": "Maximum active projects allowed (-1 for unlimited)"
+        },
+        "max_applications": {
+            "type": "integer",
+            "description": "Maximum job applications per month (-1 for unlimited)"
+        },
+        "priority_listing": {
+            "type": "boolean",
+            "description": "Whether listings get priority placement"
+        },
+        "advanced_analytics": {
+            "type": "boolean",
+            "description": "Access to advanced analytics dashboard"
+        },
+        "api_access": {
+            "type": "boolean",
+            "description": "Access to API endpoints"
+        },
+        "support_level": {
+            "type": "string",
+            "description": "Support level (basic, priority, dedicated)"
+        },
+        "features": {
+            "type": "string",
+            "description": "JSON string of additional features"
+        },
+        "is_active": {
+            "type": "boolean",
+            "description": "Whether plan is currently available"
+        },
+        "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Creation timestamp"
+        }
+    },
+    "required": [
+        "id",
+        "name",
+        "price_usd"
+    ]
+}

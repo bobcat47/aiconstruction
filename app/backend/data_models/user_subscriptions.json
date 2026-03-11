@@ -1,0 +1,63 @@
+{
+    "title": "user_subscriptions",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "Primary key, auto-increment"
+        },
+        "user_id": {
+            "type": "string",
+            "description": "User ID"
+        },
+        "plan_id": {
+            "type": "integer",
+            "description": "Reference to subscription_plans"
+        },
+        "status": {
+            "type": "string",
+            "description": "Subscription status (active, cancelled, expired, pending)"
+        },
+        "payment_method": {
+            "type": "string",
+            "description": "Payment method used (monero, bitcoin, card)"
+        },
+        "transaction_hash": {
+            "type": "string",
+            "description": "Cryptocurrency transaction hash"
+        },
+        "amount_paid": {
+            "type": "number",
+            "description": "Amount paid in crypto"
+        },
+        "currency": {
+            "type": "string",
+            "description": "Currency used (XMR, BTC, USD)"
+        },
+        "started_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Subscription start date"
+        },
+        "expires_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Subscription expiration date"
+        },
+        "auto_renew": {
+            "type": "boolean",
+            "description": "Whether subscription auto-renews"
+        },
+        "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Creation timestamp"
+        }
+    },
+    "required": [
+        "id",
+        "user_id",
+        "plan_id",
+        "status"
+    ]
+}

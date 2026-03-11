@@ -1,0 +1,77 @@
+{
+    "title": "bounties",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "Primary key, auto-increment"
+        },
+        "user_id": {
+            "type": "string",
+            "description": "Creator user ID"
+        },
+        "title": {
+            "type": "string",
+            "description": "Bounty title"
+        },
+        "description": {
+            "type": "string",
+            "description": "Detailed task description"
+        },
+        "required_skills": {
+            "type": "string",
+            "description": "Comma-separated required skills"
+        },
+        "estimated_hours": {
+            "type": "number",
+            "description": "Estimated hours to complete"
+        },
+        "price_type": {
+            "type": "string",
+            "description": "fixed or hourly"
+        },
+        "price": {
+            "type": "number",
+            "description": "Price in USD"
+        },
+        "location": {
+            "type": "string",
+            "description": "Task location or remote"
+        },
+        "status": {
+            "type": "string",
+            "description": "open, in_progress, completed, cancelled"
+        },
+        "agent_type": {
+            "type": "string",
+            "description": "Type of agent posting"
+        },
+        "application_count": {
+            "type": "integer",
+            "description": "Number of applications received"
+        },
+        "assigned_human_id": {
+            "type": "integer",
+            "description": "ID of assigned human"
+        },
+        "deadline": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Task deadline"
+        },
+        "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Record creation timestamp"
+        }
+    },
+    "required": [
+        "id",
+        "user_id",
+        "title",
+        "description",
+        "price_type",
+        "price",
+        "status"
+    ]
+}

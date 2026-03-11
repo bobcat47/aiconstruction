@@ -1,0 +1,56 @@
+{
+    "title": "listing_authorizations",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "Primary key, auto-increment"
+        },
+        "land_parcel_id": {
+            "type": "integer",
+            "description": "ID of the land parcel"
+        },
+        "broker_id": {
+            "type": "integer",
+            "description": "ID of the authorized broker"
+        },
+        "authorization_type": {
+            "type": "string",
+            "description": "Type: owner, exclusive_listing, open_listing"
+        },
+        "authorization_document_url": {
+            "type": "string",
+            "description": "URL to signed authorization document"
+        },
+        "start_date": {
+            "type": "string",
+            "format": "date",
+            "description": "Authorization start date"
+        },
+        "end_date": {
+            "type": "string",
+            "format": "date",
+            "description": "Authorization end date"
+        },
+        "commission_rate": {
+            "type": "number",
+            "description": "Commission rate percentage"
+        },
+        "status": {
+            "type": "string",
+            "description": "Status: active, expired, revoked"
+        },
+        "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Record creation timestamp"
+        }
+    },
+    "required": [
+        "id",
+        "land_parcel_id",
+        "broker_id",
+        "authorization_type",
+        "status"
+    ]
+}

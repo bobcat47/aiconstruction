@@ -1,0 +1,48 @@
+{
+    "title": "api_keys",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "Primary key, auto-increment"
+        },
+        "user_id": {
+            "type": "string",
+            "description": "Owner user ID"
+        },
+        "key_name": {
+            "type": "string",
+            "description": "Friendly name for the key"
+        },
+        "key_prefix": {
+            "type": "string",
+            "description": "First 8 chars of key for identification"
+        },
+        "key_hash": {
+            "type": "string",
+            "description": "Hashed API key"
+        },
+        "status": {
+            "type": "string",
+            "description": "active or revoked"
+        },
+        "last_used_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Last usage timestamp"
+        },
+        "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Record creation timestamp"
+        }
+    },
+    "required": [
+        "id",
+        "user_id",
+        "key_name",
+        "key_prefix",
+        "key_hash",
+        "status"
+    ]
+}

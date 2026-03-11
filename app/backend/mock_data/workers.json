@@ -1,0 +1,62 @@
+[
+    {
+        "user_id": "demo_worker_1",
+        "name": "Mike Johnson",
+        "specialty": "General Contractor",
+        "experience": "15 years",
+        "hourly_rate": 85,
+        "rating": 4.8,
+        "location": "San Francisco, CA",
+        "availability": "available",
+        "skills": "Project Management, Construction Planning, Team Leadership",
+        "completed_projects": 42,
+        "image_url": "/images/Construction.jpg",
+        "bio": "Experienced general contractor with over 15 years in commercial and residential construction",
+        "created_at": "2025-06-10 08:00:00"
+    },
+    {
+        "user_id": "demo_worker_2",
+        "name": "Sarah Chen",
+        "specialty": "Structural Engineer",
+        "experience": "12 years",
+        "hourly_rate": 95,
+        "rating": 4.9,
+        "location": "San Francisco, CA",
+        "availability": "busy",
+        "skills": "Structural Analysis, CAD Design, Building Codes",
+        "completed_projects": 38,
+        "image_url": "/images/Construction.jpg",
+        "bio": "Licensed structural engineer specializing in high-rise buildings and complex structures",
+        "created_at": "2025-07-15 10:30:00"
+    },
+    {
+        "user_id": "demo_worker_3",
+        "name": "Carlos Rodriguez",
+        "specialty": "Electrician",
+        "experience": "10 years",
+        "hourly_rate": 75,
+        "rating": 4.7,
+        "location": "Los Angeles, CA",
+        "availability": "available",
+        "skills": "Commercial Wiring, Industrial Systems, Code Compliance",
+        "completed_projects": 56,
+        "image_url": "/images/Construction.jpg",
+        "bio": "Master electrician with expertise in large-scale commercial installations",
+        "created_at": "2025-08-20 09:15:00"
+    },
+    {
+        "user_id": "demo_worker_4",
+        "name": "Jennifer Martinez",
+        "specialty": "Carpenter",
+        "experience": "8 years",
+        "hourly_rate": 65,
+        "rating": 4.6,
+        "location": "Austin, TX",
+        "availability": "available",
+        "skills": "Custom Woodwork, Framing, Finish Carpentry",
+        "completed_projects": 34,
+        "image_url": "/images/Construction.jpg",
+        "bio": "Skilled carpenter specializing in custom residential construction",
+        "created_at": "2025-09-05 14:00:00"
+    }
+]
